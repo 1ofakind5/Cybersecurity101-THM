@@ -73,6 +73,8 @@ Here is a breakdown of the specific rooms and concepts I have documented so far.
 * [Windows Security Monitoring & Threat Detection](./windows-security-monitoring.md) – Comprehensive reference documenting Windows Event Log architecture, key detection Event IDs (4624, 4688, 4104, 7045), and behavioral analysis for initial access, execution, and persistence mechanisms.
 ### 🐧 Linux Security Monitoring
 * [Linux Security Monitoring](./Linux-Security-Monitoring.md) – A SOC-oriented learning reference covering Linux log sources and triage, detection of initial access and exploitation, post-exploitation persistence and privilege escalation, and recognition of lateral movement, exfiltration, and anti-forensics across the Linux attack lifecycle.
+### 🦠 Malware Concepts for SOC
+* [Malware Concepts for SOC](./Malware-Concepts-for-SOC.md) – A SOC-oriented learning reference covering malware classification and taxonomy, safe static and dynamic file analysis techniques, detection of Living Off the Land (LotL) attacks abusing legitimate Windows tools, and practical hands-on tracing of malware infection sources.
 
 ---
 
