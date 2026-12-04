@@ -75,6 +75,8 @@ Here is a breakdown of the specific rooms and concepts I have documented so far.
 * [Linux Security Monitoring](./Linux-Security-Monitoring.md) – A SOC-oriented learning reference covering Linux log sources and triage, detection of initial access and exploitation, post-exploitation persistence and privilege escalation, and recognition of lateral movement, exfiltration, and anti-forensics across the Linux attack lifecycle.
 ### 🦠 Malware Concepts for SOC
 * [Malware Concepts for SOC](./Malware-Concepts-for-SOC.md) – A SOC-oriented learning reference covering malware classification and taxonomy, safe static and dynamic file analysis techniques, detection of Living Off the Land (LotL) attacks abusing legitimate Windows tools, and practical hands-on tracing of malware infection sources.
+### 🛠️ Threat Analysis Tools
+* [Threat Analysis Tools](./Threat-Analysis-Tools.md) – A SOC-oriented learning reference covering cyber threat intelligence frameworks and standards, enrichment of file and hash artefacts, investigation of IP and domain infrastructure using OSINT, and the synthesis of disparate indicators into actionable threat intelligence.
 
 ---
 
