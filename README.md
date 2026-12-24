@@ -77,6 +77,8 @@ Here is a breakdown of the specific rooms and concepts I have documented so far.
 * [Malware Concepts for SOC](./Malware-Concepts-for-SOC.md) – A SOC-oriented learning reference covering malware classification and taxonomy, safe static and dynamic file analysis techniques, detection of Living Off the Land (LotL) attacks abusing legitimate Windows tools, and practical hands-on tracing of malware infection sources.
 ### 🛠️ Threat Analysis Tools
 * [Threat Analysis Tools](./Threat-Analysis-Tools.md) – A SOC-oriented learning reference covering cyber threat intelligence frameworks and standards, enrichment of file and hash artefacts, investigation of IP and domain infrastructure using OSINT, and the synthesis of disparate indicators into actionable threat intelligence.
+### 🛡️ SIEM Triage for SOC
+* [SIEM Triage for SOC](./SIEM-Triage-for-SOC.md) – A SOC-oriented learning reference covering SIEM log ingestion and correlation, alert triage workflows in Splunk (SPL) and Elastic (KQL/Kibana), hands-on ELK incident investigation, and end-to-end compromised host triage with timeline reconstruction.
 
 ---
 
